@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Redirecting to app...</title>
+  <script>
+    const code = new URLSearchParams(window.location.search).get("code");
+    if (code) {
+      window.location.href = `myapp://oauth2redirect?code=${code}`;
+    } else {
+      document.body.innerText = "No code found";
+    }
+  </script>
+</head>
+<body>
+  Redirecting to app...
+</body>
+</html>
